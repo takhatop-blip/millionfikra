@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://takhatop-blip.github.io/millionfikra/sitemap.xml
